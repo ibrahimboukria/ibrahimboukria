@@ -50,17 +50,7 @@
 
 Here are some of the real-world projects I've worked on:
 
-#### 1. [Project Name 1] *(ضع اسم مشروعك هنا)*
-> **Description:** A brief description of what the project does (e.g., A platform that helps students manage their courses).
-> **Tech Stack:** Next.js, TypeScript, Tailwind CSS, PostgreSQL.
-> **Role:** Full-Stack Developer.
-> 🔗 [Live Demo](ضع_رابط_المشروع_هنا) | 📂 [Source Code](ضع_رابط_المستودع_هنا)
 
-#### 2. [Project Name 2] *(ضع اسم مشروعك هنا)*
-> **Description:** A brief description of the second project (e.g., An event management system for university clubs).
-> **Tech Stack:** Next.js, React, Tailwind CSS.
-> **Role:** Frontend Developer / Full-Stack.
-> 🔗 [Live Demo](ضع_رابط_المشروع_هنا) | 📂 [Source Code](ضع_رابط_المستودع_هنا)
 
 ---
 
